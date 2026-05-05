@@ -1,0 +1,70 @@
+/* assets/css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.7;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero {
+    background-attachment: fixed;
+    position: relative;
+}
+
+.navbar {
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.card {
+    transition: all 0.4s ease;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.btn-success {
+    background: #198754;
+    border: none;
+}
+
+.btn-success:hover {
+    background: #146c43;
+    transform: translateY(-2px);
+}
+
+.content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+footer {
+    background: linear-gradient(135deg, #0f5132, #198754);
+}
+
+/* Chat box */
+#chat-box {
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+#chat-box p {
+    margin: 12px 0;
+    padding: 10px 14px;
+    border-radius: 18px;
+    max-width: 85%;
+}
+
+#chat-box p strong {
+    color: #198754;
+}
